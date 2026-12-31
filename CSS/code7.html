@@ -24,9 +24,31 @@
           black /* green */
         );
       }
+      .dots {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        background-color: black;
+        border-radius: 50%;
+        border: 2px solid black;
+      }
+      .white-dot {
+        background-color: white;
+        border: 2px solid black;
+      }
     </style>
   </head>
   <body>
     <div class="box"></div>
+    <i>Lorem ipsum dolor sit amet.</i>
+    <div class="dots">
+      <div class="dot"></div>
+      <div class="dot white-dot"></div>
+      <div class="dot white-dot"></div>
+    </div>
   </body>
 </html>
