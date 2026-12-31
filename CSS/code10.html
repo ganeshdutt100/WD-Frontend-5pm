@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .mainBox {
+        /* background-color: lightblue; */
+        width: 400px;
+        height: 500px;
+        position: relative;
+        margin: 50px;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px;
+      }
+      .box-1 {
+        border: 2px solid red;
+        background-color: rgb(231, 100, 100);
+      }
+      .box-2 {
+        border: 2px solid blue;
+        background-color: rgb(100, 122, 231);
+      }
+      .box-3 {
+        border: 2px solid green;
+        background-color: rgb(118, 231, 100);
+        position: absolute;
+        /* z-index: -1; */
+        /* left: 50%; */
+        top: -10%;
+        right: 50px;
+        /* left: 0; */
+        /* bottom: 0; */
+        text-align: center;
+        font-size: 20px;
+        font-family: sans-serif;
+      }
+      .box-4 {
+        border: 2px solid rgb(116, 31, 117);
+        background-color: rgb(231, 100, 229);
+        position: absolute;
+        left: -10%;
+        bottom: 30px;
+        text-align: center;
+        font-size: 20px;
+        font-family: sans-serif;
+      }
+      .img img {
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="mainBox">
+      <!-- <div class="box box-1"></div>
+      <div class="box box-2"></div> -->
+      <div class="img">
+        <img
+          src="https://preview.themewagon.com/spicehaven/images/hero.webp"
+          alt=""
+        />
+      </div>
+      <div class="box box-3">price : 100$</div>
+      <div class="box box-4">Lorem, ipsum.</div>
+    </div>
+  </body>
+</html>
